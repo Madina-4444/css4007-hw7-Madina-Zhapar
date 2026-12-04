@@ -1,0 +1,10 @@
+training_seed,policy,evaluation_seed,wins,losses,draws,cutoffs,mean_reward
+11,baseline,1011,2962,6462,576,0,-0.35
+11,q_learning_eps_0.2,1011,4218,4870,912,0,-0.0652
+11,q_learning_eps_0.0,1011,4136,4895,969,0,-0.0759
+22,baseline,1022,2935,6481,584,0,-0.3546
+22,q_learning_eps_0.2,1022,4234,4893,873,0,-0.0659
+22,q_learning_eps_0.0,1022,4173,4918,909,0,-0.0745
+33,baseline,1033,2950,6496,554,0,-0.3546
+33,q_learning_eps_0.2,1033,4084,5021,895,0,-0.0937
+33,q_learning_eps_0.0,1033,4216,4902,882,0,-0.0686

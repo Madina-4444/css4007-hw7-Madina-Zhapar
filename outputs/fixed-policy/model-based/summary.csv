@@ -1,0 +1,10 @@
+seed,games,states_seen,sweeps,converged
+11,100,360,6,True
+11,1000,360,12,True
+11,10000,360,11,True
+22,100,360,6,True
+22,1000,360,10,True
+22,10000,360,11,True
+33,100,360,5,True
+33,1000,360,11,True
+33,10000,360,11,True

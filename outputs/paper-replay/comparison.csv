@@ -1,0 +1,5 @@
+method,item,paper_result
+Model-Based,V2(A),-0.333333333333
+MonteCarlo,V(A),-0.333333333333
+TD0,V(A),-0.14003
+QLearning,"Q(A,hit)",-0.13922

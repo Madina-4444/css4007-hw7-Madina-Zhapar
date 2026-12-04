@@ -1,0 +1,36 @@
+=== MONTE CARLO ===
+
+
+State A
+Returns = [1, -1, -1]
+Visits = 3
+Average = -0.333333333333
+
+State B
+Returns = [1, -1]
+Visits = 2
+Average = 0.000000000000
+
+State C
+Returns = [0]
+Visits = 1
+Average = 0.000000000000
+
+State D
+Returns = [0]
+Visits = 1
+Average = 0.000000000000
+
+State E
+Returns = [0]
+Visits = 1
+Average = 0.000000000000
+
+FINAL MONTE CARLO TABLE
+
+State     Visits    Value          
+A         3         -0.333333333333
+B         2         0.000000000000 
+C         1         0.000000000000 
+D         1         0.000000000000 
+E         1         0.000000000000 
